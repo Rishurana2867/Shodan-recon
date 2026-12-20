@@ -18,10 +18,9 @@ Report it privately instead:
    (private vulnerability reporting), or
 2. Message the maintainer, Rishu Rana, on X
    ([@Rishurana2867](https://x.com/Rishurana2867)) or LinkedIn
-   ([rishurana2867](https://linkedin.com/in/rishurana2867)) and ask for a private channel.
+   ([rishurana2867](https://linkedin.com/in/rishurana2867))
 
-Please include the version, steps to reproduce, and the impact you see. You can expect an
-acknowledgement within a few days and a fix or mitigation plan as soon as practical.
+Please include the version, steps to reproduce, and the impact you see.
 
 ## Handling your Shodan API key
 
