@@ -467,27 +467,51 @@ Yes. Pass the domain and key non-interactively, add `--no-color --no-banner`, an
 
 ## Project structure
 
+Tap any file name to open it.
+
+| File | What it is |
+|---|---|
+| [shodan_recon.py](shodan_recon.py) | The tool itself (queries, API client, reports) |
+| [requirements.txt](requirements.txt) | Dependency list (`requests`) |
+| [custom_queries.example.txt](custom_queries.example.txt) | Sample file for `--custom-queries` |
+| [README.md](README.md) | This file |
+| [LICENSE](LICENSE) | MIT license |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards |
+| [SECURITY.md](SECURITY.md) | How to report vulnerabilities |
+| [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility statement and reporting |
+| [.gitignore](.gitignore) | Keeps API keys, `.env` and scan output out of Git |
+| [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | Checklist shown on every new pull request |
+| [.github/ISSUE_TEMPLATE/bug_report.md](.github/ISSUE_TEMPLATE/bug_report.md) | Template shown when opening a bug report |
+| [.github/ISSUE_TEMPLATE/feature_request.md](.github/ISSUE_TEMPLATE/feature_request.md) | Template for feature ideas and new dorks |
+| [.github/ISSUE_TEMPLATE/config.yml](.github/ISSUE_TEMPLATE/config.yml) | Disables blank issues, links to private security reporting |
+
+<details>
+<summary>Show as a folder tree</summary>
+
 ```
 Shodan-recon/
-├── shodan_recon.py              # the tool (queries, API client, reports)
-├── requirements.txt             # dependency list (requests)
-├── custom_queries.example.txt   # sample custom queries file
-├── README.md                    # this file
-├── LICENSE                      # MIT license
-├── CONTRIBUTING.md              # how to contribute
-├── CODE_OF_CONDUCT.md           # community standards
-├── SECURITY.md                  # how to report vulnerabilities
-├── ACCESSIBILITY.md             # accessibility statement and reporting
-├── .gitignore                   # keeps API keys, .env and scan output out of Git
+├── shodan_recon.py
+├── requirements.txt
+├── custom_queries.example.txt
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── ACCESSIBILITY.md
+├── .gitignore
 └── .github/
-    ├── PULL_REQUEST_TEMPLATE.md # checklist shown on every new pull request
+    ├── PULL_REQUEST_TEMPLATE.md
     └── ISSUE_TEMPLATE/
-        ├── bug_report.md        # template shown when opening a bug report
-        ├── feature_request.md   # template for feature ideas and new dorks
-        └── config.yml           # disables blank issues, links to private security reporting
+        ├── bug_report.md
+        ├── feature_request.md
+        └── config.yml
 ```
 
-To add new built-in queries, edit the `QUERIES` dictionary near the top of `shodan_recon.py` and use `{t}` for the target domain.
+</details>
+
+To add new built-in queries, edit the `QUERIES` dictionary near the top of [shodan_recon.py](shodan_recon.py) and use `{t}` for the target domain.
 
 ---
 
@@ -503,10 +527,10 @@ This repository includes the standard community files, so contributors know what
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behavior (based on Contributor Covenant 2.1) |
 | [SECURITY.md](SECURITY.md) | How to privately report a vulnerability in the tool, and how to protect your API key |
 | [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility commitments, known limitations and how to report a barrier |
-| `.github/ISSUE_TEMPLATE/bug_report.md` | Guided template for bug reports (asks for command, output and environment) |
-| `.github/ISSUE_TEMPLATE/feature_request.md` | Template for suggesting features or new Shodan dorks |
-| `.github/ISSUE_TEMPLATE/config.yml` | Turns off blank issues and links people to private security reporting |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Checklist for pull requests (tests, no secrets, README updated, tool stays passive) |
+| [.github/ISSUE_TEMPLATE/bug_report.md](.github/ISSUE_TEMPLATE/bug_report.md) | Guided template for bug reports (asks for command, output and environment) |
+| [.github/ISSUE_TEMPLATE/feature_request.md](.github/ISSUE_TEMPLATE/feature_request.md) | Template for suggesting features or new Shodan dorks |
+| [.github/ISSUE_TEMPLATE/config.yml](.github/ISSUE_TEMPLATE/config.yml) | Turns off blank issues and links people to private security reporting |
+| [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | Checklist for pull requests (tests, no secrets, README updated, tool stays passive) |
 
 ---
 
