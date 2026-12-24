@@ -6,8 +6,10 @@ Shodan Recon takes a domain, runs a curated library of **131 Shodan queries** ag
 
 It is built for bug bounty hunters, pentesters and red teamers who are tired of typing the same dorks by hand on every target.
 
-**Developer:** Rishu Rana
-**GitHub:** [Rishurana2867](https://github.com/Rishurana2867) | **X:** [@Rishurana2867](https://x.com/Rishurana2867) | **LinkedIn:** [rishurana2867](https://linkedin.com/in/rishurana2867)
+- **Developer:** Rishu Rana
+- **GitHub:** [Rishurana2867](https://github.com/Rishurana2867)
+- **X:** [@Rishurana2867](https://x.com/Rishurana2867)
+- **LinkedIn:** [rishurana2867](https://linkedin.com/in/rishurana2867)
 
 > **Authorized use only.** Run this tool only against assets you own or that are explicitly in scope of a bug bounty program or written authorization.
 
