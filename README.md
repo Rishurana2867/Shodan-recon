@@ -2,6 +2,11 @@
 
 **Passive attack-surface discovery for a domain, powered by the Shodan API.**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)
+![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-orange)
+![Passive recon](https://img.shields.io/badge/recon-passive-lightgrey)
+
 Shodan Recon takes a domain, runs a curated library of **131 Shodan queries** against it, and tells you what Shodan has already indexed about that domain: admin panels, staging environments, exposed DevOps tools, API docs, debug pages, open databases, leaked-secret patterns, TLS problems and more. Results are saved as JSON, CSV and a Markdown report.
 
 It is built for bug bounty hunters, pentesters and red teamers who are tired of typing the same dorks by hand on every target.
@@ -34,6 +39,7 @@ It is built for bug bounty hunters, pentesters and red teamers who are tired of 
 - [Troubleshooting](#troubleshooting)
 - [FAQ](#faq)
 - [Project structure](#project-structure)
+- [Community and project health](#community-and-project-health)
 - [Responsible use](#responsible-use)
 - [Contributing and support](#contributing-and-support)
 - [License](#license)
@@ -109,8 +115,8 @@ The tool waits about 1.1 seconds between API calls to stay inside Shodan's rate 
 ## Installation
 
 ```bash
-git clone https://github.com/Rishurana2867/shodan-recon.git
-cd shodan-recon
+git clone https://github.com/Rishurana2867/Shodan-recon.git
+cd Shodan-recon
 pip install -r requirements.txt
 chmod +x shodan_recon.py
 ```
@@ -462,7 +468,7 @@ Yes. Pass the domain and key non-interactively, add `--no-color --no-banner`, an
 ## Project structure
 
 ```
-shodan-recon/
+Shodan-recon/
 ├── shodan_recon.py              # the tool (queries, API client, reports)
 ├── requirements.txt             # dependency list (requests)
 ├── custom_queries.example.txt   # sample custom queries file
@@ -472,10 +478,31 @@ shodan-recon/
 ├── CODE_OF_CONDUCT.md           # community standards
 ├── SECURITY.md                  # how to report vulnerabilities
 ├── ACCESSIBILITY.md             # accessibility statement and reporting
-└── .github/                     # issue templates and PR template
+├── .gitignore                   # keeps API keys, .env and scan output out of Git
+└── .github/
+    ├── PULL_REQUEST_TEMPLATE.md # checklist shown on every new pull request
+    └── ISSUE_TEMPLATE/
+        └── bug_report.md        # template shown when opening a bug report
 ```
 
 To add new built-in queries, edit the `QUERIES` dictionary near the top of `shodan_recon.py` and use `{t}` for the target domain.
+
+---
+
+## Community and project health
+
+This repository includes the standard community files, so contributors know what to expect:
+
+| File | Purpose |
+|---|---|
+| [README.md](README.md) | What the tool does, how it works, and how to use it |
+| [LICENSE](LICENSE) | MIT license: free to use, modify and share |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to report bugs, suggest queries and send pull requests |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behavior (based on Contributor Covenant 2.1) |
+| [SECURITY.md](SECURITY.md) | How to privately report a vulnerability in the tool, and how to protect your API key |
+| [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility commitments, known limitations and how to report a barrier |
+| `.github/ISSUE_TEMPLATE/bug_report.md` | Guided template for bug reports (asks for command, output and environment) |
+| `.github/PULL_REQUEST_TEMPLATE.md` | Checklist for pull requests (tests, no secrets, README updated, tool stays passive) |
 
 ---
 
@@ -491,9 +518,15 @@ To add new built-in queries, edit the `QUERIES` dictionary near the top of `shod
 
 ## Contributing and support
 
-Bug reports, better dorks and feature ideas are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started, and use the issue templates when you open an issue.
+Bug reports, better dorks and feature ideas are welcome.
 
-- Found a security problem in the tool itself? See [SECURITY.md](SECURITY.md).
+1. **Found a bug?** Open an issue with the **Bug report** template. Include the command you ran (use `example.com`, never a real target) and the error output. Never paste your API key.
+2. **Have a better dork or a new feature?** Open an issue to discuss it, or send a pull request. New queries go in the `QUERIES` dictionary in `shodan_recon.py` and must use the `{t}` placeholder.
+3. **Sending a pull request?** The PR template has a short checklist. In particular: test it, keep secrets and real target names out, update the README if flags or categories change, and keep the tool passive.
+
+More details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- Found a security problem in the tool itself? See [SECURITY.md](SECURITY.md) and report it privately.
 - Ran into an accessibility barrier? See [ACCESSIBILITY.md](ACCESSIBILITY.md).
 - Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
