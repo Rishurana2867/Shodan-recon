@@ -482,7 +482,9 @@ Shodan-recon/
 └── .github/
     ├── PULL_REQUEST_TEMPLATE.md # checklist shown on every new pull request
     └── ISSUE_TEMPLATE/
-        └── bug_report.md        # template shown when opening a bug report
+        ├── bug_report.md        # template shown when opening a bug report
+        ├── feature_request.md   # template for feature ideas and new dorks
+        └── config.yml           # disables blank issues, links to private security reporting
 ```
 
 To add new built-in queries, edit the `QUERIES` dictionary near the top of `shodan_recon.py` and use `{t}` for the target domain.
@@ -502,6 +504,8 @@ This repository includes the standard community files, so contributors know what
 | [SECURITY.md](SECURITY.md) | How to privately report a vulnerability in the tool, and how to protect your API key |
 | [ACCESSIBILITY.md](ACCESSIBILITY.md) | Accessibility commitments, known limitations and how to report a barrier |
 | `.github/ISSUE_TEMPLATE/bug_report.md` | Guided template for bug reports (asks for command, output and environment) |
+| `.github/ISSUE_TEMPLATE/feature_request.md` | Template for suggesting features or new Shodan dorks |
+| `.github/ISSUE_TEMPLATE/config.yml` | Turns off blank issues and links people to private security reporting |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Checklist for pull requests (tests, no secrets, README updated, tool stays passive) |
 
 ---
@@ -521,7 +525,7 @@ This repository includes the standard community files, so contributors know what
 Bug reports, better dorks and feature ideas are welcome.
 
 1. **Found a bug?** Open an issue with the **Bug report** template. Include the command you ran (use `example.com`, never a real target) and the error output. Never paste your API key.
-2. **Have a better dork or a new feature?** Open an issue to discuss it, or send a pull request. New queries go in the `QUERIES` dictionary in `shodan_recon.py` and must use the `{t}` placeholder.
+2. **Have a better dork or a new feature?** Open an issue with the **Feature request** template to discuss it, or send a pull request. New queries go in the `QUERIES` dictionary in `shodan_recon.py` and must use the `{t}` placeholder.
 3. **Sending a pull request?** The PR template has a short checklist. In particular: test it, keep secrets and real target names out, update the README if flags or categories change, and keep the tool passive.
 
 More details are in [CONTRIBUTING.md](CONTRIBUTING.md).
